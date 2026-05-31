@@ -21,6 +21,7 @@ import threat_modeling_mcp_server.tools.threat_generator as threat_generator
 import threat_modeling_mcp_server.tools.step_orchestrator as step_orchestrator
 import threat_modeling_mcp_server.tools.organization_guidelines as organization_guidelines
 import threat_modeling_mcp_server.tools.data_model_types as data_model_types
+from threat_modeling_mcp_server.tools.organization_guidelines import GUIDELINES_FOR_INSTRUCTIONS
 
 # List of all tool modules
 TOOL_MODULES = [
@@ -42,8 +43,6 @@ logger.remove()
 logger.add(sys.stderr, level=os.getenv('FASTMCP_LOG_LEVEL', 'WARNING'))
 
 # Server instructions
-from threat_modeling_mcp_server.tools.organization_guidelines import GUIDELINES_FOR_INSTRUCTIONS
-
 SERVER_INSTRUCTIONS = """
 # Threat Modeling MCP Server
 

@@ -4,8 +4,6 @@ Helps the AI assistant understand what values are valid for each field
 without needing to guess or look up documentation.
 """
 
-from loguru import logger
-
 from threat_modeling_mcp_server.models.models import (
     IndustrySector,
     DataSensitivity,

@@ -4,8 +4,7 @@ Provides reusable batch operations for tool modules that manage
 collections of items (components, threats, mitigations, etc.).
 """
 
-from typing import Dict, List, Any, Callable, Optional
-from pydantic import BaseModel
+from typing import Dict, List, Any
 
 
 async def batch_add(

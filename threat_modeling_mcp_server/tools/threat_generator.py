@@ -262,7 +262,7 @@ def register_tools(mcp):
 
         del threats[id]
         # Remove associated links
-        mitigation_links = [l for l in mitigation_links if l.threat_id != id]
+        mitigation_links = [link for link in mitigation_links if link.threat_id != id]
         logger.info(f"Deleted threat: {id}")
         return f"✅ Threat '{id}' deleted. Remaining: {len(threats)}"
 
@@ -404,7 +404,7 @@ def register_tools(mcp):
             return f"❌ Mitigation '{id}' not found. Available: {list(mitigations.keys())}"
 
         del mitigations[id]
-        mitigation_links = [l for l in mitigation_links if l.mitigation_id != id]
+        mitigation_links = [link for link in mitigation_links if link.mitigation_id != id]
         logger.info(f"Deleted mitigation: {id}")
         return f"✅ Mitigation '{id}' deleted. Remaining: {len(mitigations)}"
 

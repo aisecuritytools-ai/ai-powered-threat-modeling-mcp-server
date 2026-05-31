@@ -444,7 +444,7 @@ Generate the final threat model deliverable.
         """
         global current_phase
 
-        result = f"# Workflow Status\n\n"
+        result = "# Workflow Status\n\n"
         result += f"**Current Phase:** {current_phase} — {PHASES.get(current_phase, 'Unknown')}\n\n"
         result += "## Phase Progress\n\n"
 

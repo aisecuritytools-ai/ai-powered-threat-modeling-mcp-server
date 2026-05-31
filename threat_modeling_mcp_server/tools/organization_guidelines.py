@@ -29,7 +29,6 @@ To add new guidelines: just add a new .md file to the guidelines/ directory.
 To update guidelines: edit the .md file and redeploy.
 """
 
-import os
 from pathlib import Path
 from typing import Optional, Dict
 from loguru import logger

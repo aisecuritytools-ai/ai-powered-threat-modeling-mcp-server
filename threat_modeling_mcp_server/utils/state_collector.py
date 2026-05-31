@@ -47,7 +47,7 @@ def collect_all_state() -> Dict[str, Any]:
         },
         "threats": {k: v.model_dump() for k, v in threats.items()},
         "mitigations": {k: v.model_dump() for k, v in mitigations.items()},
-        "mitigation_links": [l.model_dump() for l in mitigation_links],
+        "mitigation_links": [link.model_dump() for link in mitigation_links],
         "workflow": {
             "current_phase": current_phase,
         },

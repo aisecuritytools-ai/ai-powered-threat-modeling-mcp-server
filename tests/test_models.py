@@ -1,6 +1,5 @@
 """Tests for Pydantic data models."""
 
-import pytest
 from threat_modeling_mcp_server.models.models import (
     BusinessContext,
     Assumption,
