@@ -10,7 +10,7 @@ RUN useradd -m -s /bin/bash -u 1000 appuser \
 
 WORKDIR /app
 
-COPY pyproject.toml ./
+COPY pyproject.toml README.md ./
 COPY threat_modeling_mcp_server/ ./threat_modeling_mcp_server/
 
 RUN pip install --no-cache-dir --upgrade pip \
